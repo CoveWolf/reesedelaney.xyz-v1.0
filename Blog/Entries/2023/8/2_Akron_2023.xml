@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<content collectionGUID="FD1D1765-A53E-4EAE-B31E-B8F1F2C2A57B">
+  <lastEdited clientType="local-build-20231012" date="2023-10-13 00:31:48 +0000"/>
+  <textBox id="generic-header-attribute" dynamic="no" visible="yes">
+    <richText>Reese&#x2019;s Boring Life</richText>
+  </textBox>
+  <image id="generic-picture-attributes" dynamic="no" visible="yes" src="2_Akron_2023_files/shapeimage_1.png" left="0px" top="0px" width="395px" height="210px"/>
+  <textBox id="generic-body-attributes" dynamic="no" visible="yes">
+    <richText>This year at Akron Ohio. I was able to win a couple of heats in the All-American Soap Box Derby national race and the AUI Rally Challenge race which was also hosted there. I had an interesting week overall, with some good and some bad parts. We started the week with some issues with the car which involved taking the entire back axle of the car off. This was annoying since it messed with our crossbine which is the ratio of weight distributed per wheel on the car. If the crossbine is off then the car will go slower. Not feeling very good about the week we started the AUI Rally Challenge race and... WE WON OUR FIRST HEAT! I was super ecstatic!! We had been to Akron 3 times before and only won one heat in those 3 years so to win our first heat of the week right off the bat was amazing! We unfortunately lost our second heat but still, I was very happy with our results. In the All-Star race which we qualified for we didn&#x2019;t win any heats but got very close which made us hopeful for the All-American race on that coming Saturday. I spent the rest of the week exercising for the All-American race. When the day came I was nervous but also confident. When it was our turn to go down I ran a good line and... NO WAY WE GOT THE HEAT!!! I was so happy to win knowing that the All-American is a one-and-done race meaning if we lost that one run down the hill we would've been out. We, unfortunately, lost the next race but it was very close and the winner of that race became 4th in the world. Overall, we placed top 18 in the world. After 7 years of racing, I am very proud of how I did. Special thanks to my Dad who has supported me and has done an awesome job with the car for a long time. He was also very happy with our results. Also thanks to everyone who has helped make an impact on me and cheered me on through my Soap Box career! I am very proud of our results! &#xD;&#xD;If you would like to watch the All-American race you can! It was filmed live on YouTube including my heats! You can find it &lt;a href="https://www.youtube.com/live/uI_cfsZUrZ8?feature=share&amp;t=11972"&gt;here&lt;/a&gt;. NOTE: The video will start when my heat is up. If you would like to watch the whole thing you will need to start the video at the beginning.&#xD;&#xD;(Picture above is the photo finish for the first heat of the All-American race in which we won!)</richText>
+  </textBox>
+  <textBox id="generic-title-attributes" dynamic="no" visible="yes">
+    <richText>Akron 2023</richText>
+  </textBox>
+  <textBox id="generic-datefield-attributes" dynamic="no" visible="yes">
+    <richText>&lt;b&gt;8/2/23&lt;/b&gt;</richText>
+  </textBox>
+</content>

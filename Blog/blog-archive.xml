@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<rss xmlns:iweb="http://www.apple.com/iweb" version="2.0">
+  <channel>
+    <title>Blog</title>
+    <link>http://reesedelaney.xyz/Reese_Delaney/Blog</link>
+    <description>Hello and welcome to my pretty average boring life. This is where I talk about the things that are going on with me currently. I started this blog thing because I needed more pages for my website so if I never post on here thats why.</description>
+    <item>
+      <title>RIP 2015-2017 12inch MacBook</title>
+      <link>http://reesedelaney.xyz/Reese_Delaney/Blog/Entries/2023/8/18_RIP_2015-2017_12inch_MacBook.html</link>
+      <guid isPermaLink="false">9775fdde-3453-441a-b95e-c832b1380650</guid>
+      <pubDate>Fri, 18 Aug 2023 10:54:29 -0700</pubDate>
+      <iweb:comment enabled="0" count="0" link="http://reesedelaney.xyz/Reese_Delaney/Blog/Entries/2023/8/18_RIP_2015-2017_12inch_MacBook.html#comment_layer"></iweb:comment>
+    </item>
+    <item>
+      <title>Akron 2023</title>
+      <link>http://reesedelaney.xyz/Reese_Delaney/Blog/Entries/2023/8/2_Akron_2023.html</link>
+      <guid isPermaLink="false">cf566d61-0227-4304-83f1-c7a96b0c3f98</guid>
+      <pubDate>Wed, 2 Aug 2023 12:43:07 -0700</pubDate>
+      <iweb:comment enabled="0" count="0" link="http://reesedelaney.xyz/Reese_Delaney/Blog/Entries/2023/8/2_Akron_2023.html#comment_layer"></iweb:comment>
+    </item>
+    <iweb:dateFormat>M/d/yy</iweb:dateFormat>
+    <iweb:baseURL>http://reesedelaney.xyz/Reese_Delaney/Blog</iweb:baseURL>
+    <iweb:maximumSummaryItems>10</iweb:maximumSummaryItems>
+  </channel>
+</rss>

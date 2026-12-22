@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+ <id>urn:iweb:D1F6AA3B-4576-4820-8100-C92A234CE07E</id>
+ <title>Page list Atom feed</title>
+ <updated>2024-01-17T09:16:07-08:00</updated>
+ <link rel="self" href="feed.xml"/>
+ <generator>iWeb</generator>
+ <author>
+  <name>iWeb</name>
+ </author>
+ <entry>
+  <id>urn:iweb:2852A6E3-A6B7-4D7F-9538-F642D5C28AC8</id>
+  <title>Home</title>
+  <title xmlns="urn:iweb:">Home</title>
+  <in-navbar xmlns="urn:iweb:">2852A6E3-A6B7-4D7F-9538-F642D5C28AC8</in-navbar>
+  <link rel="alternate" href="Home.html"/>
+  <updated>2024-01-17T09:16:07.001-08:00</updated>
+  <content>Home</content>
+ </entry>
+ <entry>
+  <id>urn:iweb:F90F3C9D-6522-4361-AE01-57CC8C5F1BE3</id>
+  <title>Blog</title>
+  <title xmlns="urn:iweb:">Blog</title>
+  <in-navbar xmlns="urn:iweb:">F90F3C9D-6522-4361-AE01-57CC8C5F1BE3</in-navbar>
+  <link rel="alternate" href="Blog/Blog.html"/>
+  <updated>2024-01-17T09:16:07.002-08:00</updated>
+  <content>Blog</content>
+ </entry>
+ <entry>
+  <id>urn:iweb:A86C44C9-3191-4C5F-B30D-2F71B64F22F1</id>
+  <title>Contact</title>
+  <title xmlns="urn:iweb:">Contact</title>
+  <in-navbar xmlns="urn:iweb:">A86C44C9-3191-4C5F-B30D-2F71B64F22F1</in-navbar>
+  <link rel="alternate" href="Contact.html"/>
+  <updated>2024-01-17T09:16:07.003-08:00</updated>
+  <content>Contact</content>
+ </entry>
+</feed>
